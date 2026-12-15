@@ -2,11 +2,11 @@
 # the PyAutoEyes dashboard. Do not edit by hand: rerun
 # `bash gallery/gallery_run.sh --all` (or `python gallery/gallery_build.py`).
 schema: 1
-generated: '2026-12-14'
+generated: '2026-12-15'
 rendered_with:
-  autogalaxy: 2026.12.14.1
-  autoarray: 2026.12.14.1
-  autofit: 2026.12.14.1
+  autogalaxy: 2026.12.15.1
+  autoarray: 2026.12.15.1
+  autofit: 2026.12.15.1
 figure_count: 45
 figures:
 - file: scripts/ellipse/images/visualization/dataset.png
@@ -247,8 +247,8 @@ figures:
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: delaunay
-  bytes: 676019
-  sha256: e642fccc86dcae03e6b0d8004ca3f03d4d238f72d0dc12629b8889523440c79b
+  bytes: 675938
+  sha256: a7d0f32933d078c6a8f7e22c374ed254380a72f652efdec20c4d44403ffa934d
 - file: scripts/interferometer/images/visualization/parametric/fit.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
