@@ -2,11 +2,11 @@
 # the PyAutoEyes dashboard. Do not edit by hand: rerun
 # `bash gallery/gallery_run.sh --all` (or `python gallery/gallery_build.py`).
 schema: 1
-generated: '2026-12-22'
+generated: '2026-12-23'
 rendered_with:
-  autogalaxy: 2026.12.22.1
-  autoarray: 2026.12.22.1
-  autofit: 2026.12.22.1
+  autogalaxy: 2026.12.23.1
+  autoarray: 2026.12.23.1
+  autofit: 2026.12.23.1
 figure_count: 45
 figures:
 - file: scripts/ellipse/images/visualization/dataset.png
@@ -151,8 +151,8 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 740189
-  sha256: 529b386ae875a891f00f700ee30f669fefe7f25f9f80faf1104bbb89d96d52c6
+  bytes: 743251
+  sha256: d26c640056be582be2e88d12f65bb35453826e98bbaa75bb8e91038b7716395d
 - file: scripts/imaging/images/visualization/delaunay/galaxies.png
   producer: scripts/imaging/visualization.py
   domain: imaging
@@ -181,8 +181,8 @@ figures:
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 935755
-  sha256: af383e43d208a8532a358a58baa4a8375e471133a5f3908102fec83888add584
+  bytes: 934564
+  sha256: 8d0521979a3352383a7118582fd30bbd3f06864b58c2b135c55af0b808b2c090
 - file: scripts/imaging/images/visualization/parametric/galaxies.png
   producer: scripts/imaging/visualization.py
   domain: imaging
