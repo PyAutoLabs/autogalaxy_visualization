@@ -99,9 +99,8 @@ image of the parametric fit, keyed `('galaxies', 'galaxy')`.
 `fit.subplot_galaxy_images` and `inversion.subplot_mappings` are true in `plots.yaml` but the
 PyAutoGalaxy plotters do not consult them today, so no `fit_log10.png` or mappings figure
 appears. `visualize_combined` / `visualize_before_fit_combined` are not rendered: they need
-several analyses (a multi-dataset fit). In the ellipse domain the `data`, `data_no_ellipse` and
-log10 variants all write `ellipse_fit.png`, so only the last-written variant survives — a
-library-side naming collision, visible in the gallery.
+several analyses (a multi-dataset fit). In the ellipse domain the `data` toggle writes two
+figures per scenario: `ellipse_fit.png` (linear colour scale) and `ellipse_fit_log10.png`.
 
 **Datasets.** Both were produced by this repo's simulators:
 
