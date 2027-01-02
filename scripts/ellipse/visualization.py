@@ -213,7 +213,7 @@ print(f"visualize_before_fit: {time.perf_counter() - t0:.1f}s")
 """
 __Visualize (per scenario)__
 
-dataset, ellipse_fit, ellipse_residuals, fit_ellipse (+ data_no_ellipse variants).
+dataset, ellipse_fit, ellipse_residuals, fit_ellipse, and ellipse_fit_log10 (the fit on a log10 colour scale).
 """
 for name, dataset, model in scenarios:
     t0 = time.perf_counter()
