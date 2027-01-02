@@ -2,280 +2,280 @@
 # the PyAutoEyes dashboard. Do not edit by hand: rerun
 # `bash gallery/gallery_run.sh --all` (or `python gallery/gallery_build.py`).
 schema: 1
-generated: '2026-12-24'
+generated: '2027-01-02'
 rendered_with:
-  autogalaxy: 2026.12.24.1
-  autoarray: 2026.12.24.1
-  autofit: 2026.12.24.1
+  autogalaxy: 2027.1.2.1
+  autoarray: 2027.1.2.1
+  autofit: 2027.1.2.1
 figure_count: 45
 figures:
 - file: scripts/ellipse/images/visualization/dataset.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: ''
-  bytes: 473994
-  sha256: 6539619577625130bcb2edc5dbc5fd84b5fae0ca19afb8a5cb5ba693a032525e
+  bytes: 451791
+  sha256: 024f28df156e8292184407374c3833db1d947dc5042225310e2c9c8b20239057
 - file: scripts/ellipse/images/visualization/masked/dataset.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: masked
-  bytes: 299568
-  sha256: 7e39b51d15a880f411fad471f125a624cbec1a165b7682834480b0110369d063
+  bytes: 276459
+  sha256: 3af5a66c516b9b58b323a36f8b96508e859e000644a3f11360f8b5be97f8120a
 - file: scripts/ellipse/images/visualization/masked/ellipse_fit.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: masked
-  bytes: 62556
-  sha256: b416d6b3ce67ac53c408925e5ef82c86cad68cc2cf110b9c6a3536f5cca3ac88
+  bytes: 58193
+  sha256: c492108b4344ab13435a27c2ef5765cb5716d0f04378e98fd7e7ecfc54d5dd1b
 - file: scripts/ellipse/images/visualization/masked/ellipse_fit_log10.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: masked
-  bytes: 184190
-  sha256: 8da9e06d50b39b67216c9d57c6b03f0ef73b0e9446e910d2f21d9f1723f439fa
+  bytes: 173490
+  sha256: d4e2af12c15b118d919c5156f97f98275deaaf118b4b74b351e4fbd9072cefbe
 - file: scripts/ellipse/images/visualization/masked/ellipse_residuals.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: masked
-  bytes: 34238
-  sha256: 7fc67bf3ee09268e46d9259fa570a506336cbccb087792e2047b5ef07a1084d6
+  bytes: 30091
+  sha256: 1f6ffa556d919e552c3003841c0dae48de7dbf9a574faa3741704c4eb0573d25
 - file: scripts/ellipse/images/visualization/masked/fit_ellipse.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: masked
-  bytes: 261435
-  sha256: 45299163c62f0e143951341cfb8dcf5e910eb136989bcdb44e3e2c5a60bde70c
+  bytes: 239689
+  sha256: 48b33fe18b9ae2091d5c489e65a45e0c02f63901afe8b25f03834ce2e93533a2
 - file: scripts/ellipse/images/visualization/multipole/dataset.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: multipole
-  bytes: 473994
-  sha256: 6539619577625130bcb2edc5dbc5fd84b5fae0ca19afb8a5cb5ba693a032525e
+  bytes: 451791
+  sha256: 024f28df156e8292184407374c3833db1d947dc5042225310e2c9c8b20239057
 - file: scripts/ellipse/images/visualization/multipole/ellipse_fit.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: multipole
-  bytes: 62259
-  sha256: fc3581d853370b54f29adc8d3381457485b44323f0dc93c60a8c012ea646ae98
+  bytes: 57419
+  sha256: a26a0a23c6b438b83b1dad28045c9a7fffcacae90835712a36f84278e8f18643
 - file: scripts/ellipse/images/visualization/multipole/ellipse_fit_log10.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: multipole
-  bytes: 329302
-  sha256: 0497ce3bb99be30e93d5fcc0de0f12d65bb129ba6c313fec7e0cd9511c492225
+  bytes: 315970
+  sha256: d3fe1803e3298ad5f5d1f1b103006dbd7fc8a185156a0b84ea5d3fbf8b03d28b
 - file: scripts/ellipse/images/visualization/multipole/ellipse_residuals.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: multipole
-  bytes: 35942
-  sha256: 279e2482d2ccde960833eb0993deeabf093cb86b24906acb5f37f641ee012606
+  bytes: 31700
+  sha256: e32b345c02c0b2b055e5ac181b751bb7ee4b853e38763d2aaa7e4d589ebcd358
 - file: scripts/ellipse/images/visualization/multipole/fit_ellipse.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: multipole
-  bytes: 280696
-  sha256: 4a0720e101c0781542b606e8fa19452efb00de6c53b11da608e23a19b62e699a
+  bytes: 256264
+  sha256: dd091164929cf7fe58a8d87429945c9d2cf15a00d2fec4017e4e268b6ba9fe61
 - file: scripts/ellipse/images/visualization/multipole_scaled/dataset.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: multipole_scaled
-  bytes: 473994
-  sha256: 6539619577625130bcb2edc5dbc5fd84b5fae0ca19afb8a5cb5ba693a032525e
+  bytes: 451791
+  sha256: 024f28df156e8292184407374c3833db1d947dc5042225310e2c9c8b20239057
 - file: scripts/ellipse/images/visualization/multipole_scaled/ellipse_fit.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: multipole_scaled
-  bytes: 62259
-  sha256: fc3581d853370b54f29adc8d3381457485b44323f0dc93c60a8c012ea646ae98
+  bytes: 57419
+  sha256: a26a0a23c6b438b83b1dad28045c9a7fffcacae90835712a36f84278e8f18643
 - file: scripts/ellipse/images/visualization/multipole_scaled/ellipse_fit_log10.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: multipole_scaled
-  bytes: 329302
-  sha256: 0497ce3bb99be30e93d5fcc0de0f12d65bb129ba6c313fec7e0cd9511c492225
+  bytes: 315970
+  sha256: d3fe1803e3298ad5f5d1f1b103006dbd7fc8a185156a0b84ea5d3fbf8b03d28b
 - file: scripts/ellipse/images/visualization/multipole_scaled/ellipse_residuals.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: multipole_scaled
-  bytes: 35942
-  sha256: 279e2482d2ccde960833eb0993deeabf093cb86b24906acb5f37f641ee012606
+  bytes: 31700
+  sha256: e32b345c02c0b2b055e5ac181b751bb7ee4b853e38763d2aaa7e4d589ebcd358
 - file: scripts/ellipse/images/visualization/multipole_scaled/fit_ellipse.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: multipole_scaled
-  bytes: 280696
-  sha256: 4a0720e101c0781542b606e8fa19452efb00de6c53b11da608e23a19b62e699a
+  bytes: 256264
+  sha256: dd091164929cf7fe58a8d87429945c9d2cf15a00d2fec4017e4e268b6ba9fe61
 - file: scripts/ellipse/images/visualization/plain/dataset.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: plain
-  bytes: 473994
-  sha256: 6539619577625130bcb2edc5dbc5fd84b5fae0ca19afb8a5cb5ba693a032525e
+  bytes: 451791
+  sha256: 024f28df156e8292184407374c3833db1d947dc5042225310e2c9c8b20239057
 - file: scripts/ellipse/images/visualization/plain/ellipse_fit.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: plain
-  bytes: 62227
-  sha256: 46b285955c518e35fa2b84c01cffa8a258e50929a0f2302c96adba5cf0bbfe09
+  bytes: 57376
+  sha256: 2a01cb04444cb43794282af2ad30b5d58dc8dac0ffb6f93401156c225dafc5e7
 - file: scripts/ellipse/images/visualization/plain/ellipse_fit_log10.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: plain
-  bytes: 329144
-  sha256: d272df8ece8e7c34b2d5ba39c09cd5b347ae8f5ddc8deefdb4a58dd9d3f0c7d3
+  bytes: 315824
+  sha256: fb385a72895da25540c51be528affd2b03afb0049b3f2a9d3164e4cd369f7b99
 - file: scripts/ellipse/images/visualization/plain/ellipse_residuals.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: plain
-  bytes: 38545
-  sha256: d8d0600ded0a6d5de5a5214911c8a9853cbca2a638d3041753b5346933416b4d
+  bytes: 33931
+  sha256: 0d61b5fa76f6a8cbd82fa087a765f14598d3c9e39219f9fecc2209c57b61c20a
 - file: scripts/ellipse/images/visualization/plain/fit_ellipse.png
   producer: scripts/ellipse/visualization.py
   domain: ellipse
   source: plain
-  bytes: 291970
-  sha256: 2f07ecc6cb696fa761d992a04e339405299e0cfdde5acfbd0aba0a3caca3a07f
+  bytes: 265760
+  sha256: 2a515b0e933e3ecbe3c7dd03d8c14d75bfd975d1a08a423cdabdfacc0298aba4
 - file: scripts/imaging/images/visualization/adapt_images.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: ''
-  bytes: 122302
-  sha256: 179622c855075100c54389a31d3b61bbecbacada6776721f130075deda478f08
+  bytes: 113407
+  sha256: 7286522f1d5ede8af2748d29138be5fdae0f831b212a9b13e9278375e6240b41
 - file: scripts/imaging/images/visualization/dataset.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: ''
-  bytes: 478571
-  sha256: da151e5deed24c5ef126f3ff61e0f795b3ccff71fb68fdab214cb60ee5724d16
+  bytes: 455753
+  sha256: 91b56f4cfc551ddab5af72aae627a42dccb9f02673767ec4b5394fd416d909bc
 - file: scripts/imaging/images/visualization/delaunay/fit.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 743251
-  sha256: d26c640056be582be2e88d12f65bb35453826e98bbaa75bb8e91038b7716395d
+  bytes: 702302
+  sha256: 47f19a3024ffb344872365a1bdc5872f25bfabb406827ea3dbb0e19b1c4a2efe
 - file: scripts/imaging/images/visualization/delaunay/galaxies.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 299005
-  sha256: 6ae97541aa46a5e1eb789d91c3c9f66445916bc7b3ac22c5cd0bd79e49f75349
+  bytes: 284414
+  sha256: 6b9fa4fff8a0c73497f383ba6e9cb29926b460b998f6579202366868f663a383
 - file: scripts/imaging/images/visualization/delaunay/galaxy_images.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 98576
-  sha256: de3aac72ef631e636a3c7ee0afba506faf30bbd73b7460267ca15c86205cd1bb
+  bytes: 90321
+  sha256: fec5c1428ec6f3bb73a541a9f2dc0d127e2628e2ac74ac936afd0aedb093bbe3
 - file: scripts/imaging/images/visualization/delaunay/inversion_0_0.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 566457
-  sha256: b0c7d3b3eacddb400f72eee4e221a843dd9afbde6e55a747d06561ef9e017613
+  bytes: 513150
+  sha256: 3fc3050397645334762a287f918c2663dc350e40c0a1efc91a81cb2a7f96d143
 - file: scripts/imaging/images/visualization/delaunay/of_galaxy_0.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: delaunay
-  bytes: 244432
-  sha256: f57083fb66dea4ece4ed28d9e6019964533d629e0cd126dc4b60c476bc9982fd
+  bytes: 232343
+  sha256: 171950f65527220983c867e8108105a5c4de273460667eec8bcb6d0a9914e460
 - file: scripts/imaging/images/visualization/parametric/fit.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 934564
-  sha256: 8d0521979a3352383a7118582fd30bbd3f06864b58c2b135c55af0b808b2c090
+  bytes: 893165
+  sha256: 4066e0180017598780d42852b6f10bd3d84f222c52e39636a822b951935e3a78
 - file: scripts/imaging/images/visualization/parametric/galaxies.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 432529
-  sha256: a0cf8004e7d368fa07cb6edf623858705e878f5662811c03f2f7f9807a0006b5
+  bytes: 400816
+  sha256: d73f5ef05c0994cfaae76105416eaf09fa075d55d68ed9a9e1c6d55389f0e409
 - file: scripts/imaging/images/visualization/parametric/galaxy_images.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 116872
-  sha256: 71c36108900af7d1dc23ab017a4e78b497e2d3d7d71830fe1d966101039127ed
+  bytes: 107400
+  sha256: b7cc16eff52ab821f57602dcdea4c44f4254201f16090a85c695cf9aef63fcff
 - file: scripts/imaging/images/visualization/parametric/of_galaxy_0.png
   producer: scripts/imaging/visualization.py
   domain: imaging
   source: parametric
-  bytes: 225851
-  sha256: 4f7babfc3bb4e7a7b6f07cd13a05cbfe2594f7186f4f49815bd04fdb138b4b5e
+  bytes: 215376
+  sha256: 28bba03cb16032eefd25996084425305497213369567d67ad48f99bb1a90368d
 - file: scripts/interferometer/images/visualization/adapt_images.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: ''
-  bytes: 96381
-  sha256: 51b3304330516eca2ceda66e8a10e58e2bbe5108f68000ebb31b1f94669d6b18
+  bytes: 88936
+  sha256: 3dbf56cf180d1fb9f4d3608d899bede54a204d206bd9dd99b7a358e53de9c92a
 - file: scripts/interferometer/images/visualization/dataset.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: ''
-  bytes: 178386
-  sha256: 634fe34136c84256655927f6262c009dd85d7dae7f2d2b93d02f5d5090837f19
+  bytes: 157781
+  sha256: 18ae2ff685e0753988470437aa15fbfb2878362cf84d554f281974fa2f38e9e7
 - file: scripts/interferometer/images/visualization/delaunay/fit.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: delaunay
-  bytes: 826050
-  sha256: 74d185935a059c206b415d7db53317aa7973b39a9b76e78b3517ef5982f77253
+  bytes: 796064
+  sha256: 7dec92b3a74c1fad1ec6be8567866cc6a5dde36fd0cf76c4204e8303a45eb73a
 - file: scripts/interferometer/images/visualization/delaunay/fit_dirty_images.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: delaunay
-  bytes: 545903
-  sha256: 11bca1724269d431ebb752816a7438645c8ca4ca8ba11d3351f17c14fd9c2361
+  bytes: 514998
+  sha256: 0cfed0063aa2b2512f5b77de8c27d05e22308cbba278580292b86731d4279169
 - file: scripts/interferometer/images/visualization/delaunay/fit_real_space.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: delaunay
-  bytes: 314320
-  sha256: 7169a8a3f9ceefb60df145eb3e74e9d65cc24850061a390906b34396c60a2e32
+  bytes: 296820
+  sha256: a7db5c8fa7fab8322637b7679f9024dacb128950caa91d0b068747e7eb2838eb
 - file: scripts/interferometer/images/visualization/delaunay/galaxies.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: delaunay
-  bytes: 246269
-  sha256: 255e9218609316a5da7b1492c3b300104f1db275a8b5aff377a1c0d31b354a0e
+  bytes: 234580
+  sha256: 7c39ed883550c920d76049c8a9fe3f2c03f9ebfabd849080586a2b4c8ccc0499
 - file: scripts/interferometer/images/visualization/delaunay/galaxy_images.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: delaunay
-  bytes: 79629
-  sha256: 2646f1ce77acae528382958cb389f42c68246dbabc078d07b68e32416141dfcc
+  bytes: 72906
+  sha256: 9099d2c9a0311c603f311125b715499587c1f2fa1b318861a0112f9893c70bc3
 - file: scripts/interferometer/images/visualization/delaunay/inversion_0_0.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: delaunay
-  bytes: 676061
-  sha256: 002e1a8c612dca5ad85eea9b636deed0ea87578b0a05697e74271b7669fce513
+  bytes: 614649
+  sha256: 2b301f07fc012216f59df40ae535a1c2c3285210924d3dcdb38a86de04e20460
 - file: scripts/interferometer/images/visualization/parametric/fit.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: parametric
-  bytes: 930634
-  sha256: 4c3748308b1102070ecc2807a30a13179646d46a5f89e84249d430f9df3c116e
+  bytes: 900292
+  sha256: 2a9185fdf2e991591309dee0697f0b71110954a32c10de8985381637db8f26af
 - file: scripts/interferometer/images/visualization/parametric/fit_dirty_images.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: parametric
-  bytes: 563958
-  sha256: 21eeb081e78fe6b2641b7b862f145e7dd9c751483d732681605b019c17fdfe73
+  bytes: 533578
+  sha256: b03a4c2fe7f69a07e4e477094795c5c58fd40b3053bc6291f65b6f33552c3d01
 - file: scripts/interferometer/images/visualization/parametric/fit_real_space.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: parametric
-  bytes: 354148
-  sha256: 632ec3dcfc43ca07da0ee44eca4187ce53f49e7f6a9d5a97eb349ef47c31fcc9
+  bytes: 329765
+  sha256: dc6d720a508651116c1a0322ea185c349a5228e637244fdf2d25094fc9c664c8
 - file: scripts/interferometer/images/visualization/parametric/galaxies.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: parametric
-  bytes: 354148
-  sha256: 632ec3dcfc43ca07da0ee44eca4187ce53f49e7f6a9d5a97eb349ef47c31fcc9
+  bytes: 329765
+  sha256: dc6d720a508651116c1a0322ea185c349a5228e637244fdf2d25094fc9c664c8
 - file: scripts/interferometer/images/visualization/parametric/galaxy_images.png
   producer: scripts/interferometer/visualization.py
   domain: interferometer
   source: parametric
-  bytes: 100552
-  sha256: 438cfd8e96d19d66a9d0070f5034774d9ffcbbfa8e1c5bbe6cf37f1b584d411d
+  bytes: 92533
+  sha256: f6385921350c1ce7fbf55dd0d62faf59138d0bf09afda8d59da00ec9ace33bc7
